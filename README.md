@@ -18,6 +18,7 @@ compare.html           — full competitive comparison vs. Depop, Poshmark, What
 assets/css/styles.css  — all styling (light theme, Space Grotesk + Inter)
 assets/js/main.js      — mobile nav, FAQ accordion, scroll-reveal (vanilla JS, no deps)
 assets/img/favicon.svg — site icon
+sitemap.xml            — page list for search engines (add new pages here)
 ```
 
 ## Local preview
